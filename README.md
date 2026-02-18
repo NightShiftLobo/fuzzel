@@ -22,13 +22,7 @@ Each flavour includes these accent variants:
 - `warm-highlight`
 - `storm-grey`
 
-## Usage
-
-Alright mate 😌 let’s make it original and Nightshift-Lobo-worthy:
-
----
-
-### Applying Nightshift Lobo to Fuzzel
+## Applying Nightshift Lobo to Fuzzel
 
 1. Open your `fuzzel.ini` configuration file.
    You’ll find it in:
